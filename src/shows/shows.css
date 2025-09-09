@@ -19,6 +19,7 @@
 .show-details {
   display: grid;
   gap: 1rem;
+  color: white;
 }
 
 @media (width >= 500px) {
